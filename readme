@@ -1,0 +1,96 @@
+#  Weather Now App
+
+Weather Now is a **full-stack weather application** that provides **real-time weather details** including:
+-  Temperature  
+-  Wind Speed  
+-  Humidity  
+
+The project is built with **separate Frontend and Backend** parts, along with **JWT-based Authentication** and **smooth animations** for a better user experience.  
+
+---
+
+## Features
+-  **Real-time Weather Data** (temperature, wind speed, humidity).  
+-  **Authentication System** using **JWT** (Login, Signup, Protected Routes).  
+-  **Beautiful UI with Animations** for weather forms and components.  
+-  **Frontend (React.js)** for interactive user interface.  
+-  **Backend (Node.js, Express.js, MongoDB)** for APIs and authentication.  
+-  **Secure APIs** with JWT middleware.  
+
+---
+
+## 📂 Project Structure
+
+
+WEATHER-NOW-PROJECT
+│── backend/ # Node.js + Express + MongoDB backend
+│ ├── controllers/
+│ ├── middleware/
+│ ├── models/
+│ ├── routes/
+│ ├── utils/
+│ ├── server.mjs
+│ ├── package.json
+│ └── .env
+│
+│── frontend/ # React frontend
+│ ├── public/
+│ ├── src/
+│ │ ├── auth/ # Auth service (JWT handling)
+│ │ ├── components
+│ │ ├── styles
+│ │ ├── utils
+│ │ ├── App.js
+│ │ └── index.js
+│ └── package.json
+│
+└── README.md
+
+
+
+##  Tech Stack
+### **Frontend**
+- React.js  
+- CSS  
+
+### **Backend**
+- Node.js  
+- Express.js  
+- MongoDB  
+- JWT Authentication  
+
+---
+
+##  Installation & Setup
+
+###  Clone the Repository
+```bash
+cd weather-now
+
+
+cd backend
+npm install
+
+
+
+cd frontend
+npm install
+npm start
+
+
+##  Output
+
+###  Home Page
+![Home Page](./outputPhoto/homePage.png)
+
+###  Initial Page
+![Initial Page](./outputPhoto/initialPage.png)
+
+###  Login Page
+![Login Page](./outputPhoto/loginPage.png)
+
+###  Sign Up Page
+![Sign Up Page](./outputPhoto/signUpPage.png)
+
+###  Weather Output Page
+![Weather Output](./outputPhoto/weatherOuput.png)
